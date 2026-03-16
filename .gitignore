@@ -1,0 +1,37 @@
+# Unity generated
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Obj/
+/Build/
+/Builds/
+/.vs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Rider/VSCode/IDE
+.idea/
+.vscode/
+
+# Unity build outputs
+*.apk
+*.aab
+*.app
+*.ipa
+*.unitypackage
+
+# C# project files (regenerated)
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+
+# Crash reports / debug logs
+firebase-debug.log
